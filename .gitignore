@@ -1,0 +1,13 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated logs and reports
+*.log
+system_report.csv
+
+# Temporary test file
+loop_test.py
