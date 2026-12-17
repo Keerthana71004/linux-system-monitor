@@ -5,6 +5,7 @@ import os
 import time
 from datetime import datetime
 
+MONITOR_INTERVAL = 5
 # Define usage thresholds
 CPU_THRESHOLD = 80
 RAM_THRESHOLD = 80
@@ -162,7 +163,7 @@ print("Press Ctrl + C to stop monitoring.")
 try:
     while True:
         monitor_system()
-        time.sleep(5)
+        time.sleep(MONITOR_INTERVAL)
 
 except KeyboardInterrupt:
     print("\nMonitoring stopped by user.")
