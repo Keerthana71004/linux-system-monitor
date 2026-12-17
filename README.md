@@ -16,9 +16,9 @@ A Python-based Linux system monitoring utility that tracks CPU utilization, memo
 ## Technologies Used
 
 - Python 3
-- Ubuntu Linux
+- Linux (Ubuntu)
 - psutil
-- Bash
+- Bash terminal
 - Git and GitHub
 - Python logging and CSV modules
 
